@@ -41,7 +41,7 @@
     "textlint-rule-preset-ja-technical-writing": "12.1.0",
     "textlint-rule-preset-ja-spacing": "3.1.0"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@12.24.0",
   "pnpm": {
     "executionEnv": {
       "nodeVersion": "25.9.0"
